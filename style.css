@@ -1,0 +1,697 @@
+body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body * {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+input {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    outline: none;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+.header-top .container {
+    padding: 13px 0 28px 0;
+}
+
+.logo {
+    width: 109px;
+    height: 40px; 
+    
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+}
+
+.line {
+    width: 1px;
+    height: 38px;
+    background-color: #EBEBEB;
+    margin-left: 19px;
+    margin-right: 9px;
+}
+
+.cart-link {
+    display: flex;
+    column-gap: 6px;
+
+}
+
+.cart-link img {
+    width: 20px;
+    height: 20px;
+}
+
+.cart-link span {
+    color: #6C6C6C;
+}
+.nav-menu ul {
+    display: flex;
+    column-gap: 40px;
+}
+
+.nav-menu a {
+    color: #6C6C6C;
+    font-size: 12px;
+    line-height: 22px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.nav-menu a:hover {
+    text-decoration: underline;
+}
+
+.nav-menu a.active {
+    color: #AC1313;
+}
+
+.banner {
+    background-image: url(/img/banner-bg.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner .container {
+    padding: 127px 0  136px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 576px;
+}
+
+.banner-photo {
+    margin-left: -97px;
+    margin-bottom: -6px;
+}
+
+.product-categories {
+    border-bottom: 1px solid #EBEBEB;
+}
+
+.product-categories .container {
+    flex-direction: column;
+    padding-top: 120px;
+    padding-bottom: 151px;
+    position: relative;
+}
+
+.product-vertical-text {
+    position: absolute;
+    left: -225px;
+    top: 370px;
+    transform: rotate(270deg);
+    font-size: 18px;
+    line-height: 34px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #DBDBDB;
+}
+
+.vases-vertical-text {
+    position: absolute;
+    right: -257px;
+    top: 620px;
+    transform: rotate(270deg);
+    font-size: 20px;
+    line-height: 34px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #DBDBDB;
+}
+
+.store-vertical-text {
+    position: absolute;
+    left: -179px;
+    top: 813px;
+    transform: rotate(270deg);
+    font-size: 19px;
+    line-height: 34px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #DBDBDB;
+}
+
+.pompeo-vertical-text {
+    position: absolute;
+    right: -270px;
+    top: -432px;
+    transform: rotate(270deg);
+    font-size: 15px;
+    line-height: 34px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #DBDBDB;
+}
+
+.section-title {
+    color: #D77474;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 2px;
+    display: flex;
+    justify-content: center;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 58px;
+    width: 422px;
+    margin-bottom: 14px;
+}
+
+.banner-content h1 {
+    position: relative;
+}
+
+.icon {
+    position: absolute;
+    top: -14px;
+    right: -57px;
+}
+
+.banner-text {
+    font-family: "Libre Franklin", sans-serif;
+    color: #6C6C6C;
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 51px;
+}
+
+.banner-button {
+    display: inline-block;
+    padding: 19px 31px 21px 40px;
+    background-color: #AC1313;
+    color: #FFFFFF;
+    font-size: 12px;
+    line-height: 22px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+}
+
+.category-title {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 63px;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 50px;
+    margin-top: 40px;
+}
+
+.icon-product {
+    position: relative;
+    top: -16px;
+    right: -3px;
+}
+
+.items-list {
+    display: flex;
+    justify-content: center;
+    column-gap: 151px;
+}
+
+.categories-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    width: 240px;
+    height: 240px;
+    border-width: 30px;
+    border-style: solid;
+}
+
+.categories-item div {
+    line-height: 38px;
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+.categories-item.brown {
+    background-color: #E4B366;
+    border-color: #D9AA61;
+}
+
+.categories-item.orange {
+    background-color: #F05B10;
+    border-color: #E4560F;
+}
+
+.categories-item.red {
+    background-color: #A21010;
+    border-color: #9A0F0F;
+}
+
+.category-text {
+    display: flex;
+    column-gap: 142px;
+    justify-content: center;
+    margin-top: 90px;
+}
+
+.category-description {
+    width: 510px;
+}
+
+.category-description h3 {
+    font-weight: 700;
+    font-size: 29px;
+    line-height: 36px;
+    margin-bottom: 23px;
+}
+
+.text {
+    font-family: "Libre Franklin", sans-serif;
+    font-size: 14px;
+    line-height: 24px;
+    color: #6C6C6C;
+}
+.category-description h3.since {
+    width: 279px;
+ }
+
+ .category-description h3.produts {
+    width: 323px;
+ }
+
+ .vases .container {
+    flex-direction: column;
+    padding-bottom: 151px;
+    padding-top: 77px;
+    position: relative;
+ }
+
+ .gold-vase {
+    display: flex;
+    column-gap: 86px;
+    justify-content: center;
+}
+
+.wrapp-vase {
+    position: relative;
+    z-index: 1;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+}
+
+.greys-bg {
+    width: 100%;
+    height: 220px;
+    background-color: #F5F5F5;
+    position: absolute;
+    z-index: -1;
+    bottom: 114px;
+ }
+
+.gold-vase-text {
+    width: 388px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+ .title-vase {
+    padding-bottom: 23px;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 34px;
+ }
+
+.button-details {
+    font-weight: 700;   
+    font-size: 14px;
+    line-height: 24px;
+    color: black;
+    padding-top: 27px;
+ }
+
+ .orange-vase {
+    display: flex;
+    column-gap: 190px;
+    justify-content: center;
+    flex-direction: row-reverse;
+    padding-top: 120px;
+    border-bottom: 1px solid #EBEBEB;
+ }
+
+ .orange-vase-text {
+    width: 388px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.online-store .container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 121px;
+    padding-bottom: 120px;
+    position: relative;
+}
+
+.tittle-store {
+    color: #D77474;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+    display: flex;
+    justify-content: center;
+}
+
+.store-text{
+    margin-bottom: 63px;
+}
+
+.store-text h3 {
+    display: flex;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 50px;
+    text-transform: uppercase;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 20px;
+    width: 1200px;
+}
+
+.product-item {
+    width: 371px;
+    height: 580px;
+    border-bottom: 1px solid #EBEBEB;
+    margin-bottom: 60px;
+}
+
+
+.product-name {
+    font-size: 16px;
+    line-height: 26px;
+    padding-top: 20px;
+    color: #6C6C6C;
+}
+
+.product-price {
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.store-button { 
+    text-align: center;
+    display: inline-block;
+    padding: 19px 31px 21px 40px;
+    background-color: #AC1313;
+    color: #FFFFFF;
+    font-size: 12px;
+    line-height: 22px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    justify-content: center;
+
+}
+
+.ready-shop-banner { 
+    background-image: url(/img/ready-bg.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ready-shop-banner .container {
+    padding: 121px 0 120px 0;
+    width: 1200px;
+}
+
+.ready-content{
+    width: 566px;
+}
+
+.pompeo-title {
+    color: #D77474;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 2px;
+    padding-bottom: 7px;
+}
+
+.ready-tittle {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 46px;
+    padding-bottom: 13px;
+}
+
+.ready-text {
+    font-family: "Libre Franklin", sans-serif;
+    width: 421px;
+    color: #6C6C6C;
+    font-size: 16px;
+    line-height: 24px;
+    padding-bottom: 30px;
+}
+
+.ready-link {
+    color: #AC1313;
+    text-decoration: underline;
+
+}
+
+.news-content .container {
+    padding-bottom: 162px;
+    flex-direction: column;
+    padding-top: 122px;
+    align-items: center;
+    border-bottom: 1px solid #EBEBEB;
+}
+
+.logo-text {
+    color: #D77474;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 2px;
+    margin-top: 40px;
+    text-transform: uppercase;
+}
+
+.logo-news {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.news-text {
+    font-size: 40px;
+    line-height: 50px;
+    margin-top: 40px;
+}
+
+.news-email {
+    display: flex;
+    margin-top: 63px;
+
+}
+
+.send-mail {
+    width: 320px;
+    height: 45px;
+    padding: 13px 149px 12px 10px;
+}
+
+.button-email {
+    width: 175px;
+    background-color: #000000;
+    color: white;
+    padding: 13px 7px 12px 7px;
+    cursor: pointer;
+}
+
+.sign-text {
+    display: flex;
+    justify-content: center;
+    margin-top: 42px;
+    column-gap: 10px;
+}
+
+.box {
+    width: 13px;
+    height: 13px;
+    background-color: #8534FF;
+    border-radius: 0;
+}
+
+.news-sign {
+    color:  #A1A1A1;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.pompeo-footer {
+    background-color: #FBFBFB;
+}
+
+.pompeo-footer .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 107px;
+    padding-bottom: 90px;
+    border-bottom: 1px solid #EBEBEB;
+    position: relative;
+}
+
+.footer-link{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pompeo-footer-text {
+    font-family: "Libre Franklin", sans-serif;
+    margin-top: 30px;
+    margin-bottom: 70px;
+    width: 340px;
+    font-size: 14px;
+    line-height: 24px;
+    color: #6C6C6C;
+    text-align: center;
+}
+
+.pompeo-footer-bio {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footer-mail{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-map {
+    margin-left: 240px;
+    margin-right: 205px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-call {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-tittle {
+    font-size: 13px;
+    line-height: 23px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+}
+
+.footer-data {
+    font-size: 14px;
+    line-height: 24px;
+    color: #6C6C6C;
+    text-align: center;
+}
+
+.footer-data-map {
+    font-size: 14px;
+    line-height: 24px;
+    color: #6C6C6C;
+    width: 170px;
+    text-align: center;
+}
+
+.footer-top {
+    background-color: #F8F8F8;
+}
+
+.footer-top .container {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-text {
+    font-size: 12px;
+    line-height: 22px;
+    color: #6C6C6C;
+    column-gap: 2px;
+}
+
+.fatty-text {
+    color: #000000;
+}
